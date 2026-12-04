@@ -1,0 +1,16 @@
+{
+  "name": "@rrglab/varde",
+  "version": "0.1.0",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "exports": {
+    "./continuity": "./src/continuity.js",
+    "./memory-scope": "./src/memory-scope.js"
+  }
+}
