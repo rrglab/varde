@@ -15,4 +15,7 @@ node examples/demo.mjs
 
 The demo uses synthetic session data. AI agents: start with [AGENTS.md](AGENTS.md).
 
-MIT. No external services or dependencies.
+[RSAL 1.0](LICENSE), source-available. No external services or dependencies.
+
+## Licensing (prospective)
+[RSAL 1.0](LICENSE): up to two commercial human users free; from the third a commercial license is required. AI agents do not count. Prior MIT grants remain valid. [Paid subscriptions](https://github.com/rrglab/rrglab/blob/main/COMMERCIAL-SUBSCRIPTION-POLICY.txt).
